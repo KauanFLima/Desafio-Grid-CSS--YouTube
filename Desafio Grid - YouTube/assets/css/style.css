@@ -1,0 +1,61 @@
+.container-header{
+        display: flex; 
+        flex-direction: row; 
+        gap: 24px; 
+        justify-content: space-between;
+        height: 56px; 
+        align-items: center;
+    } 
+
+    .left{ 
+        margin-left: 24px; 
+    } 
+        
+    #menu{ 
+        margin-right: 24px; 
+    }
+
+    .center{ 
+        flex: 1; 
+        display: flex; 
+        justify-content: center; 
+    }
+
+    .right{ 
+        margin-right: 24px; 
+    }
+    
+    #bell{
+         margin-right: 24px; 
+    }
+
+    #upload{ 
+        margin-right: 24px; 
+    }
+
+    body {
+        margin: 0;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 240px 1fr;
+        width: 100%;
+    }
+
+    .sidebar{
+        display: grid;
+        padding: 24px;
+        box-sizing: border-box;
+        
+    }
+
+    .container{
+        display: grid;
+        background-color: #f9f9f9;
+        margin-top: 20px;
+
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-rows: repeat(3, 240px);
+}
+    
